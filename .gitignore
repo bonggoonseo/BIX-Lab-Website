@@ -1,5 +1,7 @@
-# 로컬 미리보기 설정 (사이트에는 필요 없음)
-.claude/
+# 로컬 미리보기 설정 중 미리보기 서버 2개 파일만 올림 (집 PC에서도 미리보기 가능하게)
+.claude/*
+!.claude/launch.json
+!.claude/serve.ps1
 
 # 원본 사진 (사이트에는 줄인 assets/professor.jpg만 올림)
 assets/KakaoTalk_*
